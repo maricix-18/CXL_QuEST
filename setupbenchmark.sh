@@ -1,5 +1,7 @@
 #!/bin/bash
 
+git clone https://github.com/google/benchmark.git
+
 cd benchmark
 
 mkdir -p build
@@ -11,6 +13,8 @@ sudo cmake --build . --config Release --target install
 
 cd ..
 cd ..
+
+git clone https://github.com/QuEST-Kit/QuEST.git
 
 cd QuEST
 mkdir -p build
